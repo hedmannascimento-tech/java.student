@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="600" viewBox="0 0 1020 600">
+<svg xmlns="http://www.w3.org/2000/svg" width="1020" height="620" viewBox="0 0 1020 620">
   <defs>
     <style>
       .title { font: bold 24px "Microsoft YaHei", "PingFang SC", sans-serif; fill: #1F2937; }
@@ -19,7 +19,7 @@
     </marker>
   </defs>
 
-  <rect x="0" y="0" width="1020" height="600" fill="#F8FAFC"/>
+  <rect x="0" y="0" width="1020" height="620" fill="#F8FAFC"/>
 
   <text x="510" y="42" text-anchor="middle" class="title">学生信息管理系统 ER 图</text>
   <text x="510" y="66" text-anchor="middle" class="subtitle">学生信息管理系统 · 共 3 张表（t_class / t_student / t_user）</text>
@@ -79,8 +79,9 @@
   <text x="700" y="314" text-anchor="middle" class="relLabel" style="font-size:12px;fill:#6B7280;">登录账号（可空）</text>
 
   <!-- ================= 图例与说明 ================= -->
-  <rect x="20" y="490" width="980" height="88" rx="8" fill="#FFFFFF" stroke="#DCE3EE"/>
-  <text x="38" y="518" class="note"><tspan class="pk">PK</tspan> 主键　　<tspan class="fk">FK</tspan> 外键　　→ 外键关联方向</text>
-  <text x="38" y="542" class="note">表间关系：t_class (1) —— (N) t_student：一个班级有多名学生，学生表的 class_id 是外键；</text>
-  <text x="38" y="564" class="note">　　　　　t_student (1) —— (0..1) t_user：一个学生最多绑定一个登录账号，用户表的 student_id 是外键（管理员为 NULL，删除学生时级联删除账号）。</text>
+  <rect x="20" y="486" width="980" height="112" rx="8" fill="#FFFFFF" stroke="#DCE3EE"/>
+  <text x="38" y="512" class="note"><tspan class="pk">PK</tspan> 主键　　<tspan class="fk">FK</tspan> 外键　　→ 外键关联方向　　连线上的 1 与 N 表示一对多关系</text>
+  <text x="38" y="536" class="note">① t_class (1) —— (N) t_student：一个班级有多名学生，学生表的 class_id 是外键；</text>
+  <text x="38" y="560" class="note">② t_student (1) —— (0..1) t_user：一个学生最多绑定一个登录账号，用户表的 student_id 是外键；</text>
+  <text x="38" y="584" class="note">　 管理员账号的 student_id 为 NULL；删除学生时，该学生绑定的登录账号会级联删除。</text>
 </svg>
