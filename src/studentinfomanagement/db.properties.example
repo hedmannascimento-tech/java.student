@@ -1,0 +1,6 @@
+# 数据库连接配置示例
+# 使用方法：把本文件复制一份，改名为 db.properties，然后把下面的用户名、密码改成自己的
+jdbc.driver=com.mysql.cj.jdbc.Driver
+jdbc.url=jdbc:mysql://localhost:3306/student_info_db?useUnicode=true&characterEncoding=UTF-8&useSSL=false&serverTimezone=Asia/Shanghai&allowPublicKeyRetrieval=true
+jdbc.username=root
+jdbc.password=你的数据库密码
